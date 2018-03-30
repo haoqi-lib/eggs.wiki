@@ -2,6 +2,8 @@ https://github.com/camsong/blog/issues/3
 
 https://jigsawye.gitbooks.io/mostly-adequate-guide/content/ch3.html#8th-grade-math
 
+https://haoqicat.com/fp 的内容很多也适合移动到书中。
+
 
 # 一个概念就是函数式编程的全部
 
