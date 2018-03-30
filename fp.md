@@ -1,6 +1,7 @@
 https://github.com/camsong/blog/issues/3
 
 https://jigsawye.gitbooks.io/mostly-adequate-guide/content/ch3.html#8th-grade-math
+https://llh911001.gitbooks.io/mostly-adequate-guide-chinese/content/ch3.html#%E8%BF%BD%E6%B1%82%E2%80%9C%E7%BA%AF%E2%80%9D%E7%9A%84%E7%90%86%E7%94%B1
 
 https://haoqicat.com/fp 的内容很多也适合移动到书中。
 
